@@ -1,0 +1,8 @@
+{
+  "name": "Delícia",
+  "description": "Aplicativo de educação alimentar com valores nutricionais, benefícios para a saúde, cuidados e dicas práticas de consumo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
