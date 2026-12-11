@@ -15,6 +15,17 @@
     />
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('delicia-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -22,7 +33,7 @@
       rel="stylesheet"
     />
   </head>
-  <body class="bg-[#F7F8F6] text-[#16211B] antialiased selection:bg-[#1E6B45]/15 selection:text-[#16211B]">
+  <body class="bg-[#F7F8F6] text-[#16211B] dark:bg-[#0D1410] dark:text-[#ECF1ED] antialiased selection:bg-[#1E6B45]/15 dark:selection:bg-[#4ADE80]/20 selection:text-[#16211B] dark:selection:text-[#ECF1ED]">
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
