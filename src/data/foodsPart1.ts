@@ -1,3 +1,7 @@
+import appleImage from '../assets/images/food_apple_fuji_1797026297917.jpg';
+import avocadoImage from '../assets/images/food_avocado_hass_1797026298431.jpg';
+import pearImage from '../assets/images/food_pear_williams_1797026298292.jpg';
+import sweetPotatoImage from '../assets/images/food_sweet_potato_1797026299655.jpg';
 import type { FoodItem } from '../types/food';
 
 export const FOODS_PART_1: FoodItem[] = [
@@ -7,7 +11,7 @@ export const FOODS_PART_1: FoodItem[] = [
     aliases: ['maca', 'maçã', 'maca fuji', 'maca gala', 'maca verde', 'macas', 'maçãs'],
     category: 'Frutas',
     preparationState: 'Crua, com casca',
-    imageUrl: '/src/assets/images/food_apple_fuji_1797026297917.jpg',
+    imageUrl: appleImage,
     botanicalPalette: { bg: '#F4EAE8', fg: '#7A271A', accent: '#B42318' },
     summary:
       'Fruta de baixa densidade calórica, rica em pectina (fibra solúvel) e compostos fenólicos concentrados principalmente na casca.',
@@ -123,7 +127,7 @@ export const FOODS_PART_1: FoodItem[] = [
     aliases: ['pera', 'pêra', 'pera williams', 'peras', 'pêras'],
     category: 'Frutas',
     preparationState: 'Crua, com casca',
-    imageUrl: '/src/assets/images/food_pear_williams_1797026298292.jpg',
+    imageUrl: pearImage,
     botanicalPalette: { bg: '#EDF3E6', fg: '#3B5220', accent: '#4D7C0F' },
     summary:
       'Fruta suculenta de sabor suave, com destaque para o teor expressivo de fibras alimentares e potássio.',
@@ -356,7 +360,7 @@ export const FOODS_PART_1: FoodItem[] = [
     aliases: ['abacate', 'abacates', 'avocado', 'guacamole'],
     category: 'Frutas',
     preparationState: 'Cru, polpa fresca (variedade nacional)',
-    imageUrl: '/src/assets/images/food_avocado_hass_1797026298431.jpg',
+    imageUrl: avocadoImage,
     botanicalPalette: { bg: '#EAF2E8', fg: '#234D2A', accent: '#1E6B45' },
     summary:
       'Fruta singular por ser fonte de gorduras monoinsaturadas, fibras, vitamina E e potássio, com baixíssimo teor de açúcar.',
@@ -471,7 +475,7 @@ export const FOODS_PART_1: FoodItem[] = [
     aliases: ['batata doce', 'batata-doce', 'batatadoce'],
     category: 'Cereais e Tubérculos',
     preparationState: 'Cozida sem sal, sem casca',
-    imageUrl: '/src/assets/images/food_sweet_potato_1797026299655.jpg',
+    imageUrl: sweetPotatoImage,
     botanicalPalette: { bg: '#F7EFE7', fg: '#7C3E12', accent: '#C2410C' },
     summary:
       'Tubérculo rico em carboidratos complexos, fibras e precursores de vitamina A (nas variedades de polpa alaranjada) ou antocianinas (nas roxas).',

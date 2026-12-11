@@ -5,6 +5,7 @@ import { FoodSearchBar } from './components/FoodSearchBar';
 import { MethodologySection } from './components/MethodologySection';
 import { TopNav } from './components/TopNav';
 import { FOODS_DATABASE } from './data/foods';
+import heroImage from './assets/images/hero_botanical_foods_1797026297200.jpg';
 import type { DietGoalKey, FoodCategory, FoodItem } from './types/food';
 import {
   filterCatalogFoods,
@@ -12,7 +13,7 @@ import {
   searchFoods,
 } from './utils/searchFoods';
 
-const HERO_IMAGE_PATH = '/src/assets/images/hero_botanical_foods_1797026297200.jpg';
+const HERO_IMAGE_PATH = heroImage;
 
 export default function App() {
   const [query, setQuery] = useState('');
